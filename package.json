@@ -1,5 +1,5 @@
 {
-  "name": "devmind-mcp",
+  "name": "@iflow-mcp/devmind",
   "version": "2.1.10",
   "description": "DevMind MCP - AI Assistant Memory System - Pure MCP Tool",
   "main": "dist/index.js",
